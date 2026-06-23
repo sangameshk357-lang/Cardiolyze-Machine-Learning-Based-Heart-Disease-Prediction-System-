@@ -1,0 +1,2 @@
+# Cardiolyze-Machine-Learning-Based-Heart-Disease-Prediction-System-
+Developed a machine learning-based application to predict heart disease risk using patient health data. Performed data preprocessing, exploratory data analysis, feature engineering, and model evaluation using Python . Built an interactive web interface for real-time predictions, supporting early diagnosis and healthcare decision-making.
